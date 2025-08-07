@@ -118,11 +118,11 @@ gcc procurar_remedios.c -o procurar_remedios
 
 ## 🔧 Melhorias que fiz (porque sou perfeccionista 😄)
 
-- **Tratamento de erros** robusto (não trava por qualquer coisa!)
-- **Validação de entrada** (não aceita qualquer bobagem!)
-- **Interface amigável** (até sua avó consegue usar!)
-- **Código modular** (organizado e bonito!)
-- **Documentação** clara (porque código sem documentação é caos!)
+- **Tratamento de erros** robusto 
+- **Validação de entrada** 
+- **Interface amigável** 
+- **Código modular** 
+- **Documentação** 
 
 ## 📝 Licença
 
